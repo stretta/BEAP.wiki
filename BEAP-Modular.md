@@ -1,0 +1,37 @@
+Berklee Electroacoustic Pedagogy
+Matthew Davidson
+November 2012
+
+Beap Modular is a synthesis pedagogical tool. It is not designed as a production tool, although it can be used for production in a limited manner. Beap requires Max 6. 
+
+Beap emulates the signal characteristics of a 1v/oct voltage controlled modular synthesizer. All patch cords operate at signal rate and conform to the Eurorack +/-5 volt signal standard. Any patch cord can be routed to an output on a DC-coupled audio interface to control a hardware modular. Pitch-accurate 1v/oct hardware oscillator tracking is supported with the Calibrated output module. Known DC-coupled audio interfaces include most MOTU Audio interfaces up through the 828mk3 Hybrid. These interfaces do not support DC coupled inputs as well, so don't expect input from your modular to work below audio rate control signals. However, gates are easily extracted using the Gate Extraction module. 
+
+### Advantages
+Unique hardware/software modular integration
+Free to use (Max 6 required to edit patches)
+Patches can be easily shared
+Great for Max prototyping
+Useful for teaching signal characteristics of modular synths and as an introduction to audio and synthesis using Max. 
+
+### Limitations
+Monophonic
+No patched feedback between modules
+No mechanism for delay compensation when using mixed hardware/software environments (yet).
+
+### Presets
+To save presets, paste the Master/Presets.maxpat module. Shift click on a cell to write into that memory location.
+
+### Sharing
+Beap modules are encapsulated bpatchers. Therefore, you can save a Beap patch, delete the Beap library and the Beap patch you created will continue to function. A Beap patch is fully portable/patch compatible to any Max 6 user. You can save a Beap patch as an application. Max Runtime users can open Beap patches. Beap patches are "Copy compress" compatible so you can easily share patches that demonstrate synthesis concepts with students and teachers. Beap modules can be opened to demonstrate how digital signal processing works inside Max. 
+
+### Max Signal Compatibility
+For simplicity, communication between Beap modules is flattened to a audio rate signal floating point number ranging from -5. to +5. Fortunately, it is fairly easy to translate values from Max (like a 0-127 pitch value) to this standard. Consult the Beap Style Guide for examples.
+
+### License
+[need time to think about this] 
+
+### Installation
+Move the BEAP folder to inside of Max 6/patches/clippings folder
+
+### Use
+To place a Beap module in your max patcher window, control click to invoke Max's contextual menu then select Paste From>beap>[module]. 
