@@ -2,7 +2,6 @@
 * Reverb
 * Delay
 * Envelope - ASR
-* Just Quantizer (mgd)
 * Modal Quantizer (mgd)
 * vst~ host
 * VCADSR
