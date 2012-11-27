@@ -28,6 +28,7 @@ For simplicity, communication between Beap modules is flattened to a audio rate 
 
 ### Installation
 Move the BEAP folder to inside of Max 6/patches/clippings folder
+Use of the calibrated output module requires the [sigmund~](http://crca.ucsd.edu/~tapel/software.html) external
 
 ### Use
 To place a Beap module in your max patcher window, control click to invoke Max's contextual menu then select Paste From>beap>[module]. 
