@@ -1,5 +1,5 @@
 * Waveshaper
-* Reverb
+* Reverb (Use gen~ reverb)
 * Delay
 * Envelope - ASR
 * Modal Quantizer (mgd)
@@ -7,6 +7,9 @@
 * VCADSR
 * Arbitrary Bi Polar Break Point Envelope
 * Morphing preset mixer
+* Karplus Strong generator (use gen~ karplus strong)
+* Morphing Sequencer (modify spectral for sequencer)
+* CV events that get fired at certain long-form metronomic times
 
 ***
 
