@@ -2,7 +2,7 @@ The following modules are not compatible with Max 5 due to the use of objects su
 
 * Filters/Ladder
 * Filters/MFFB
-* Level/Envelope Follower
+* Level/Envelope Follower (module will work, but scope display will not)
 * Oscillator/Spectra
 * Scope/Scope
 * Scope/Big Scope
