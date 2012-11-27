@@ -4,7 +4,7 @@ The following modules are not compatible with Max 5 due to the use of objects su
 * Filters/MFFB
 * Level/Envelope Follower (module will work, but scope display will not)
 * Oscillator/Spectra
-* Scope/Scope
-* Scope/Big Scope
+* Scope/Scope (use the Max 5 version)
+* Scope/Big Scope (use the Max 5 version)
 
 Other modules should be compatible with Max 5 now.
