@@ -1,4 +1,4 @@
-* Waveshaper
+* More flavors of waveshapers and distortions
 * Reverb (Use gen~ reverb)
 * Delay
 * Envelope - ASR
