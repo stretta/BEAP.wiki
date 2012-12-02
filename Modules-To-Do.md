@@ -19,6 +19,7 @@
 * Karplus Strong generator (use gen~ karplus strong)
 * CV events that get fired at certain long-form metronomic times
 * Simulated 258
+* Simulate harmonic animation section of AFG
 
 ***
 
