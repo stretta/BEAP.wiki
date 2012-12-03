@@ -7,5 +7,6 @@ The following modules are not compatible with Max 5 due to the use of objects su
 * Oscillator/Spectra
 * Scope/Scope (use the Max 5 version)
 * Scope/Big Scope (use the Max 5 version)
+* Quadrature Risset Generator
 
 Other modules should be compatible with Max 5 now.
