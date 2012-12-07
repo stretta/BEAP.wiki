@@ -30,18 +30,18 @@
 
 
 ### monome subsystem
-device manager (serialosc input)
-router
-fromarc
-toarc
-plane
-polygome
+* device manager (serialosc input)
+* router
+* fromarc
+* toarc
+* plane
+* polygome
 
 ### MIDI
-transpose (semitone offset)
-MIDI note to voltage
-voltage to MIDI note
-gate to bang
-bang to gate
-scale and bias
-sample and hold
+* transpose (semitone offset)
+* MIDI note to voltage
+* voltage to MIDI note
+* gate to bang
+* bang to gate
+* scale and bias
+* sample and hold
