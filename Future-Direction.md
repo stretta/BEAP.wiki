@@ -1,0 +1,7 @@
+There are two aspects of BEAP I'm enjoying that don't have anything to do with the 1v/oct signaling standard/protocol. One is the reusability of bpatchers. Another is adherence to the design and preset standards. The conceptual size of functional modules feels right, in other words, the simplicity of a module is of an optimum granularity. 
+
+It wasn't long before I started thinking about how the monome would work with this system. Earlier this year, I took a stab at re-writing polygome. In addition to a complete rewrite with a new data structure, and the ability to elegantly adapt to various grid sizes while using one code base, I added built in synthesis options and modulation control into the instrument itself. At first the re-write was quite beautiful, but around the time I started abstracting things, it became gnarly and grotesque. 
+
+Part of the problem is there is no 'right' configuration. What if I applied the BEAP solution to monome management? With BEAP, I can quickly prototype a synthesis environment. Maybe I can modularize monome functions so it is easy to custom build a monome environment that can then be used as a front end for the synthesis environment? How great would it to be able to pull up an entire monome performance 'environment'?
+
+At the beginning I had considered using color to indicate 'kinds' of modules, but I wasn't fully confident of where I thought those borders would be drawn. This is a circumstance where I believe a color change would be quite effective. 
