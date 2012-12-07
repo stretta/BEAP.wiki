@@ -26,3 +26,12 @@
 * Delay Compensation
 * Report the timing of two signals
 * Morphing Preset manager
+
+
+### monome subsystem
+device manager (serialosc input)
+router
+fromarc
+toarc
+plane
+polygome
