@@ -1,3 +1,4 @@
+### BEAP
 * More flavors of waveshapers and distortion
 * Reverb (Use gen~ reverb)
 * Delay (start with stretta delay) (mgd)
@@ -35,3 +36,12 @@ fromarc
 toarc
 plane
 polygome
+
+### MIDI
+transpose (semitone offset)
+MIDI note to voltage
+voltage to MIDI note
+gate to bang
+bang to gate
+scale and bias
+sample and hold
