@@ -1,7 +1,7 @@
 Please report and/or fix any inconsistencies 
 
-* all inputs and outputs named
-* inside a bpatcher
+* all inlets and outlets named
+* module is inside a bpatcher and works properly with "paste from..."
 * bpatcher is named
 * all parameters named
 * pattr working correctly
