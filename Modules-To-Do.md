@@ -1,13 +1,12 @@
 ### BEAP
 * More flavors of waveshapers and distortion
+* Triple morphing filter
 * Envelope - ASR
 * Envelope - decay
-* Sequencer - Trigger (mgd)
 * Overdrive
 * FFB - static 15-ch fixed filter bank with ƒc at moog ffb standard
 * use 2D.wave~ with custom wavetable
 * Crossfade
-* Arbitrary Bi Polar Break Point Envelope (use function~)
 * VC Mixer
 * Karplus Strong generator (use gen~ karplus strong)
 * CV events that get fired at certain long-form metronomic times
