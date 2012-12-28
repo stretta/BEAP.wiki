@@ -14,3 +14,6 @@ Assuming Beap is installed in the correct location (inside the Max 6/patches/cli
 
 ### Setting parameters numerically
 Click on a parameter to put it in focus. Then type in the desired value. 
+
+### LPF
+The LPF module (low pass filter) uses the Max lores~ object. This filter does not close all the way down, and resonance does not shut all the way off. This is normal. If this is annoying, use the Ladder filter module.
