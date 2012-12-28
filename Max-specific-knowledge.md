@@ -1,4 +1,7 @@
-If you're learning the fundamentals of synthesis with BEAP, this may be your first exposure to Max. Beap is a collection of bpatchers that represent familiar synthesis modules that are themselves built out of lower level Max objects. You don't need to know how to use Max in order to use Beap, but there are a few Max-specifc issues you need to be aware of to get started. 
+If you're learning the fundamentals of synthesis with BEAP, this may be your first exposure to Max. Beap is a collection of bpatchers that represent familiar synthesis modules that are themselves built out of lower level Max objects. You don't need to know how to use Max in order to use Beap, but there are a few Max-specifc issues you need to be aware of to get started.
+
+### Max Runtime vs. Max
+The Max Runtime app is a free application that will allow anyone to run Beap patches, this includes changing any parameters. Editing a patch (adding/changing/removing/modules or routing patch cords) requires the full version of Max. Max comes with a free 30-day trial. Educational pricing is available for Max, consult http://cycling74.com for details. 
 
 ### Audio Engine
 If Max's audio engine is not running, Beap may appear to not be working. If you go to the Options menu and choose Audio Status... you can check the state of the audio engine and turn it on if need be. Most patches are going to require some sort of audio output, and the BEAP>Output>Stereo module includes a button that toggles the audio engine on and off.
