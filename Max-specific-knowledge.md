@@ -20,3 +20,6 @@ Click on a parameter to put it in focus. Then type in the desired value.
 
 ### LPF
 The LPF module (low pass filter) uses the Max lores~ object. This filter does not close all the way down, and resonance does not shut all the way off. This is normal. If this is annoying, use the Ladder filter module.
+
+### Graphic ADSR
+The sustain segment of the graphic ADSR is indicated as a white circle. There is no graphical extension of the sustain segment that is typically seen in representations of ADSRs. 
