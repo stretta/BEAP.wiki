@@ -18,6 +18,15 @@ Assuming Beap is installed in the correct location (inside the Max 6/patches/cli
 ### Setting parameters numerically
 Click on a parameter to put it in focus. Then type in the desired value. 
 
+### Open-drag gesture
+Holding down the option key and dragging a module works as expected, the module is duplicated. Multiple patch cords can be selected using the same option-drag gesture, and multiple patch cords can be moved in one step. (Max 6.0.5 or later)
+
+### Shift-select
+Shift-select as discontiguous selection works in a consistent manner as all other MacOS applications.
+
+### Copy compressed
+In addition to normal copy/paste functions, Max includes a special 'copy compressed' function, available under the edit menu. This operation combines copy and paste and compression into a single step that flattens a Max (Beap) patch to a text format that can be emailed easily. To retrieve a compressed patch, simply select the text block and paste like normal into a blank Max patcher window. For small patches, this may be faster than saving a patch, zipping the patch file and attaching the file to an email document.
+
 ### LPF
 The LPF module (low pass filter) uses the Max lores~ object. This filter does not close all the way down, and resonance does not shut all the way off. This is normal. If this is annoying, use the Ladder filter module.
 
