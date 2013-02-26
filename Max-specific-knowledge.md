@@ -18,8 +18,11 @@ Assuming Beap is installed in the correct location (inside the Max 6/patches/cli
 ### Setting parameters numerically
 Click on a parameter to put it in focus. Then type in the desired value. 
 
-### Open-drag gesture
+### Option-drag gesture
 Holding down the option key and dragging a module works as expected, the module is duplicated. Multiple patch cords can be selected using the same option-drag gesture, and multiple patch cords can be moved in one step. (Max 6.0.5 or later)
+
+### Fine knob resolution
+For fine resolution knob manipulation, hold down the command key.
 
 ### Shift-select
 Shift-select as discontiguous selection works in a consistent manner as all other MacOS applications.
