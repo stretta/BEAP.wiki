@@ -29,7 +29,7 @@ For simplicity, communication between Beap modules is flattened to a audio rate 
 ### Installation
 Unzip the BEAP zip file (downloaded from https://github.com/stretta/BEAP (the cloud ZIP folder). Move the BEAP-Master folder to inside of Max 6/patches/clippings folder. I like to rename it to BEAP, but that isn't necessary.
 
-Use of the calibrated output module (and some examples) requires the [sigmund~] external (http://crca.ucsd.edu/~tapel/software.html). Download the signmund~ and place it in the Max 6/Cycling 74/msp-externals folder. Then restart Max. Currently sigmund~ is 32-bit only is is not compatible with Max 6.1 when running in 64-bit mode.
+Use of the calibrated output module (and some examples) requires the [sigmund~] external (http://crca.ucsd.edu/~tapel/software.html). Download the signmund~ and place it in the Max 6/Cycling 74/msp-externals folder. Then restart Max. Currently sigmund~ is 32-bit only and is not compatible with Max 6.1 when running in 64-bit mode.
 
 ### Use
 To place a Beap module in your max patcher window, control click to invoke Max's contextual menu then select Paste From>beap>[module]. 
