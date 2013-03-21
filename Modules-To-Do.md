@@ -1,6 +1,5 @@
 ### BEAP
 * More flavors of waveshapers and distortion
-* Triple morphing filter
 * Envelope - ASR
 * Envelope - decay
 * Overdrive
@@ -24,15 +23,12 @@ OK, this is not going to work, unfortunately. pattr is fine for remembering pres
 
 
 ### monome subsystem
-* device manager (serialosc input)
-* router
-* fromarc
-* toarc
-* plane
-* polygome
+arc gesture recorder
+scope to monome
+monome multislider
+plane-m
 
 ### MIDI
-* transpose (semitone offset)
 * MIDI note to voltage
 * voltage to MIDI note
 * gate to bang
