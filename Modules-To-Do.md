@@ -7,7 +7,6 @@
 * use 2D.wave~ with custom wavetable
 * Crossfade
 * VC Mixer
-* Karplus Strong generator (use gen~ karplus strong)
 * CV events that get fired at certain long-form metronomic times
 * Simulated 258
 * Simulate harmonic animation section of AFG
@@ -19,19 +18,5 @@ OK, this is not going to work, unfortunately. pattr is fine for remembering pres
 
 * Delay Compensation
 * Report the timing of two signals
-* Morphing Preset manager
-
 
 ### monome subsystem
-arc gesture recorder
-scope to monome
-monome multislider
-plane-m
-
-### MIDI
-* MIDI note to voltage
-* voltage to MIDI note
-* gate to bang
-* bang to gate
-* scale and bias
-* sample and hold
