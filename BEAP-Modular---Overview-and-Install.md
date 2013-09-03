@@ -34,5 +34,9 @@ Use of the calibrated output module (and some examples) requires the [sigmund~] 
 ### Use
 To place a Beap module in your max patcher window, control click to invoke Max's contextual menu then select Paste From>beap>[module]. 
 
+### Getting Started
+Darwin Grosse has authored a great getting started guide.
+http://cycling74.com/wiki/index.php?title=BEAP_Analog_Model_Curriculum_Outline
+
 Matthew Davidson
 November 2012
