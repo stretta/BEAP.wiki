@@ -1,11 +1,6 @@
 ### BEAP
-* More flavors of waveshapers and distortion
-* Envelope - ASR
-* Envelope - decay
-* Overdrive
+* More flavors of waveshapers and distortion (use macro osc model to load in wave shaper models)
 * FFB - static 15-ch fixed filter bank with ƒc at moog ffb standard
-* use 2D.wave~ with custom wavetable
-* Crossfade
 * VC Mixer
 * CV events that get fired at certain long-form metronomic times
 * Simulated 258
