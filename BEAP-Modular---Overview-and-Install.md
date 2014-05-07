@@ -24,7 +24,7 @@ Beap modules are encapsulated bpatchers. Therefore, you can save a Beap patch, d
 For simplicity, communication between Beap modules is flattened to a audio rate signal floating point number ranging from -5. to +5. Fortunately, it is fairly easy to translate values from Max (like a 0-127 pitch value) to this standard. Consult the Beap Style Guide for examples.
 
 ### License
-[need time to think about this] 
+Beap is free to use and include in your patches. You can include Beap modules in your patches. You can distribute a Max patch that is comprised of nothing but Beap modules. They're just Max bpatchers anyway. It is designed to be a teaching and learning tool. What you can't do is redistribute Beap as your own thing. If any of this is unclear, please ask. 
 
 ### Installation
 Unzip the BEAP zip file (downloaded from https://github.com/stretta/BEAP (the cloud ZIP folder). Move the BEAP-Master folder to inside the Max 6.1/packages folder. Rename the BEAP-Master folder to BEAP,the Launchr module will function. (Re)-Launch Max. 
