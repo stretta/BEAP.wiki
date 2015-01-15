@@ -1,1 +1,1 @@
-Since Beap modules are added to a patch via the "Paste From..." function, use of [loadbang] should be avoided.
+Since Beap modules are added to a patch via the "Paste From..." function, use of [loadbang] should be avoided.  Use the "pastebang" abstraction in place of loadbang.
