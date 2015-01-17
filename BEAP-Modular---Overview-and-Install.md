@@ -1,4 +1,4 @@
-BEAP (Berklee Electro Acoustic Pedagogy) Modular is a synthesis pedagogical tool. It is not intended as a production tool, although it can be used for production in a limited manner. Beap requires Max 6 for full functionality.
+BEAP (Berklee Electro Acoustic Pedagogy) Modular is a synthesis pedagogical tool. It is not intended as a production tool, although it can be used for production in a limited manner. Beap requires Max 6+ for full functionality.
 
 Beap emulates the signal characteristics of a 1v/oct voltage controlled modular synthesizer. All patch cords operate at signal rate and conform to the Eurorack +/-5 volt signal standard. Any patch cord can be routed to an output on a DC-coupled audio interface to control a hardware modular. Pitch-accurate 1v/oct hardware oscillator tracking is supported with the Calibrated output module. Known DC-coupled audio interfaces include most MOTU Audio interfaces up through the 828mk3 Hybrid. These interfaces do not support DC coupled inputs as well, so don't expect input from your modular to work below audio rate control signals. However, gates are easily extracted using the Gate Extraction module. 
 
