@@ -26,10 +26,28 @@ For simplicity, communication between Beap modules is flattened to a audio rate 
 ### License
 Beap is free to use and include in your patches. You can include Beap modules in your patches. You can distribute a Max patch that is comprised of nothing but Beap modules. They're just Max bpatchers anyway. It is designed to be a teaching and learning tool. What you can't do is redistribute Beap as your own thing. If any of this is unclear, please ask. 
 
-### Installation
-Unzip the BEAP zip file (downloaded from https://github.com/stretta/BEAP (the cloud ZIP folder). Move the BEAP-Master folder to inside the Max 6.1/packages folder. Rename the BEAP-Master folder to BEAP,the Launchr module will function. (Re)-Launch Max. 
+### Installation of the latest stable version
 
+#### Max 7
+1. Unzip the BEAP zip file (downloaded from https://github.com/stretta/BEAP (the cloud ZIP folder). 
+2. Move the BEAP-Master folder to inside the folder packages. It is located at ~/Documents/Max 6.1/packages/ on Mac OSX or My Documents/Max 7/packages/ on Windows. 
+3. Rename the BEAP-Master folder to BEAP,the Launchr module will function. 
+4. (Re)-Launch Max. 
+5. The latest stable modules will be available via Right-Click, Paste From, BEAP (all capitalized letters).
+
+#### Max 6.1
+Follow the same procedure as Max 7, but the packages folder will be located at ~/Documents/Max 6.1/packages/ on Mac OSX or My Documents/Max 6.1/packages/ on Windows. 
+
+#### Calibrating the output (all versions of Max)
 Use of the calibrated output module (and some examples) requires the [sigmund~] external (http://crca.ucsd.edu/~tapel/software.html). Download the signmund~ and place it in the Max 6/Cycling 74/msp-externals folder. Then restart Max. Currently sigmund~ is 32-bit only and is not compatible with Max 6.1 when running in 64-bit mode.
+
+### Install from source (for tech people only!)
+In a terminal
+
+1. cd ~/Documents/Max\ 7/packages/
+2. git clone url_of_repo (please fork your own version if you want to contribute)
+3. cd BEAP/
+4. git checkout dev
 
 ### Use
 To place a Beap module in your max patcher window, control click to invoke Max's contextual menu then select Paste From>beap>[module]. 
