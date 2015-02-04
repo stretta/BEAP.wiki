@@ -30,7 +30,7 @@ Beap is free to use and include in your patches. You can include Beap modules in
 
 #### Max 7
 1. Unzip the BEAP zip file (downloaded from https://github.com/stretta/BEAP (the cloud ZIP folder). 
-2. Move the BEAP-Master folder to inside the folder packages. It is located at ~/Documents/Max 6.1/packages/ on Mac OSX or My Documents/Max 7/packages/ on Windows. 
+2. Move the BEAP-Master folder to inside the folder packages. It is located at ~/Documents/Max 7/packages/ on Mac OSX or My Documents/Max 7/packages/ on Windows. 
 3. Rename the BEAP-Master folder to BEAP,the Launchr module will function. 
 4. (Re)-Launch Max. 
 5. The latest stable modules will be available via Right-Click, Paste From, BEAP (all capitalized letters).
