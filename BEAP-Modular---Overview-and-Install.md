@@ -56,5 +56,17 @@ To place a Beap module in your max patcher window, control click to invoke Max's
 Darwin Grosse has authored a great getting started guide.
 http://cycling74.com/wiki/index.php?title=BEAP_Analog_Model_Curriculum_Outline
 
+### Saving Beap Presets with MaxForLive in Ableton
+Problem :Since pattrstorage object saves the presets under Live Sets and not in .amxd files its not possible to recall your presets/beap patches from the Places section in Ableton Live's library and eventually in other songs(or even other tracks of the same set/song).So you lose all your data when you try to access it outside of that Live Set or that particular track.
+
+Solution : Once you've created your BEAP Patch, you need to create 3 objects:-
+
+1. "pattrstorage blob" object.In Unlock Mode, elect the pattrstorage object, Right click>Inspector>All>Parameter>Check the box next to "Parameter Mode Enable">Then Check the box next to "Auto-Update Parameter.." 
+2. "autopattr" object,which is to be clicked once (In Locked Mode) in order to automatically take a snapshot of all parameter values.
+3. "preset" object - In Unlock Mode, select the patterstorage object, Right click>Inspector>All>preset>Type "blob" next to Pattrstorage. 
+Shift+Right Click to store presets,Right Click to recall presets.
+4. Live kind of has a hack of saving "Live Set" level information inside .alc extension file clips(which saves track level information) without actually creating a Live Set(or .als files).
+In order to do that create a custom folder say "BEAP Patches", create a midi clip inside of that respective track in which your patch is contained and drag it inside the custom folder.Now it saves the file at the macro level so that you could use it in another sets or songs too and use the "preset" object to recall different presets of your patches.
+ 
 Matthew Davidson
 November 2012
