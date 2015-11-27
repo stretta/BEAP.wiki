@@ -22,7 +22,7 @@ Problem :Since pattrstorage object saves the presets under Live Sets and not in 
 
 Solution : Once you've created your BEAP Patch, you need to create 3 objects:-
 
-1. "pattrstorage blob" object.In Unlock Mode, elect the pattrstorage object, Right click>Inspector>All>Parameter>Check the box next to "Parameter Mode Enable">Then Check the box next to "Auto-Update Parameter.." 
+1. "pattrstorage blob" object.In Unlock Mode, select the pattrstorage object, Right click>Inspector>All>Parameter>Check the box next to "Parameter Mode Enable">Then Check the box next to "Auto-Update Parameter.." 
 2. "autopattr" object,which is to be clicked once (In Locked Mode) in order to automatically take a snapshot of all parameter values.
 3. "preset" object - In Unlock Mode, select the patterstorage object, Right click>Inspector>All>preset>Type "blob" next to Pattrstorage. 
 Shift+Right Click to store presets,Right Click to recall presets.
